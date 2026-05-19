@@ -27,16 +27,24 @@ A Bash-based Linux automation project that configures secure passwordless SSH au
 ## How to Run
 
 Clone the repository
-- git clone https://github.com/Atul2330/SSH_Secure_Login.git
+```bash
+git clone https://github.com/Atul2330/SSH_Secure_Login.git
+```
 
 Move into the project directory
-- cd SSH_Secure_Login
+```bash
+cd SSH_Secure_Login
+```
 
 Give Executable permission to the script:
-- chmod +x ssh_secure_login.sh
+```bash
+chmod +x ssh_secure_login.sh
+```
 
 Run the script:
-- ./ssh_secure_login.sh
+```bash
+./ssh_secure_login.sh
+```
 
 ## Workflow
 
